@@ -1,6 +1,6 @@
 A list of features currently planned or in consideration.
 
-Feel free to open issues for feature suggestions (despite what the issue templates say) but be aware that I have limited energy and may choose not to implement features.
+Feel free to open issues for feature suggestions (despite what the issue templates say) but be aware that I have limited energy and may choose not to implement features. If you want to see a particular feature, you may need to implement it yourself.
 
 # Planned
 * Wild Pokemon: Global family-to-family

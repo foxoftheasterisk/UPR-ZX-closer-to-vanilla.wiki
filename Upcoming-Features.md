@@ -5,9 +5,10 @@ Feel free to open issues for feature suggestions (despite what the issue templat
 # Implemented in source (but not released)
 * Wild Pokemon: Implemented "Keep Themes" for global 1-to-1
 * Wild Pokemon: Replace "Keep Primary" with "Keep Theme Or Primary"
+* Wild Pokemon: Implemented Global family-to-family. Allows all secondary options that Global 1-to-1 does.
+* Wild Pokemon: "Use Time Based Encounters" is now on by default, including in DPPt where it previously could not be selected. (This has not been tested thoroughly.)
 
 # Planned
-* Wild Pokemon: Global family-to-family
 * Wild Pokemon: Same evolutionary stage and/or Basic Pokemon only
 * Modify "Use Local Pokemon" so it doesn't fail when used in combination with type theming and there is a type with no local Pokemon.
 * Trainer: "Selective" movesets - better than default, worse than "Improved". (May replace default.)

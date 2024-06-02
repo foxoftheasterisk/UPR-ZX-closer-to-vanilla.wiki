@@ -16,7 +16,7 @@ Feel free to open issues for feature suggestions (despite what the issue templat
 
 # Considering
 * Modify "Use Local Pokemon" to allow post-game trainers to use post-game Pokemon. (Note, this would be implemented on a game-by-game basis, starting with Gen 5 (as the post-game trainers in gen 5 are already tagged).)
-* Starter: "Non-local Pokemon"
+* Starter: "Non-local Pokemon". (Either prevents the starters from being selected as wild Pokemon, or prevents all local Pokemon from being selected as starters, depending whether wild pokemon are being randomized or not.)
 * Trainer: Trainer 1-to-1 (e.g., a trainer with six Magikarp will now have six Lotad or six Feebas rather than a mix)
 * Strictness slider for "Similar Strength"
 * Move "Similar Strength" and "Catch Em All" to checkboxes

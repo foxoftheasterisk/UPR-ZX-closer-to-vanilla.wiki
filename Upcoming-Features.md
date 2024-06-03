@@ -22,3 +22,5 @@ Feel free to open issues for feature suggestions (despite what the issue templat
 * Move "Similar Strength" and "Catch Em All" to checkboxes
 * "No unchanged Pokemon" checkbox (for trainers, wild Pokemon, starters...)
 * Make "Catch Em All" emphasize main-game areas
+* Statics: "Keep Primary"
+* Statics: "Don't Change Story Encounters" (defining story encounters as a named pokemon you have to encounter)
